@@ -1,5 +1,5 @@
 console.log("JS Loaded");
-const API_URL = "http://127.0.0.1:5000/api/tasks";
+const API_URL = "https://todo-app-d6ss.onrender.com/api/tasks";
 
 async function fetchTasks() {
   try {
